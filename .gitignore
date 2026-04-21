@@ -1,0 +1,14 @@
+# Binaries
+*.exe
+*.out
+*.app
+expense-tracker
+
+# OS
+.DS_Store
+
+# Env
+.env
+
+# Logs
+*.log
